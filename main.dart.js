@@ -108151,6 +108151,7 @@ case 3:o=g
 n=t.N
 m=A.q(n,n)
 m.m(0,"provider","google")
+m.m(0,"redirect_to",c)
 if(o!=null)m.P(0,A.a8(["flow_type",p.cx.b,"code_challenge",o,"code_challenge_method","s256"],n,n))
 n=A.kd(null,null,null,null,null,null,m,null,null).f
 if(n==null)n=""
@@ -113445,7 +113446,7 @@ s=p}for(;;)switch(s){case 0:p=4
 k=$.d5().b
 k===$&&A.a()
 s=7
-return A.l(A.anL(k.gf3(),B.tu,null),$async$Cm)
+return A.l(A.anL(k.gf3(),B.tu,"https://diegooo-13.github.io/VetInnis_Web/"),$async$Cm)
 case 7:m=b
 k=m?null:"No se pudo abrir el inicio de sesi\xf3n con Google"
 q=k
